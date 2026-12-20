@@ -1,35 +1,54 @@
-﻿# GHLearning-EasyNLog
-[![.NET](https://github.com/gordon-hung/GHLearning-EasyNLog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/GHLearning-EasyNLog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/GHLearning-EasyNLog)
+﻿# ghlearning-easynlog
 
-## Purpose and Scope
-The GHLearning-EasyNLog repository is an educational codebase designed to demonstrate NLog integration patterns with multiple logging targets in ASP.NET Core applications. This repository contains five demonstration applications, each showcasing how to integrate NLog with different external logging systems including console/file output, Elasticsearch, Loki, Seq, and Sentry.
+[![.NET](https://github.com/gordon-hung/ghlearning-easynlog/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-easynlog/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-easynlog)
 
-This overview covers the repository structure, common architectural patterns, and learning progression. For detailed information about setting up the development environment and CI/CD pipeline, see Getting Started. For implementation details of specific demo applications, see Demo Applications.
+**English** | [繁體中文](README.zh-TW.md)
 
-## Repository Structure
-The repository follows a clean solution structure with all demonstration projects organized under a src folder. Each project represents a complete ASP.NET Core Web API application with NLog integration targeting a specific logging destination.
+## Purpose and scope
 
-## Key Features
-### Standardized API Endpoints
-- LoggersController with endpoints for Error, Info, Warning, Debug, and Trace logging
-- InfoController for retrieving system information
-- Health check endpoints at /live and /healthz
+An educational codebase that demonstrates **NLog** integration patterns with multiple logging targets in ASP.NET Core. It contains five demo applications, each showing how to send NLog output to a different system: console/file, Elasticsearch, Loki, Seq and Sentry.
 
-### Comprehensive Documentation
-- Swagger UI for interactive API testing
-- ReDoc for detailed API documentation
-- Scalar API reference for modern documentation experience
-- HTTP test files for rapid endpoint testing
+## Repository structure
 
-### Development Best Practices
-- EditorConfig for consistent code formatting
-- CI/CD pipeline with GitHub Actions
-- Health monitoring for production readiness
-- Environment-specific configuration management
+All demo projects live under `src`. Each one is a complete ASP.NET Core Web API with NLog configured for a specific destination.
 
-This repository serves as a practical reference for implementing NLog in real-world scenarios, demonstrating both basic - concepts and advanced integration patterns with popular logging platforms.
+| Project | Target |
+|---|---|
+| `GHLearning.EasyNLog.AppConsole` | Console and file |
+| `GHLearning.EasyNLog.AppElasticsearch` | Elasticsearch |
+| `GHLearning.EasyNLog.AppLoki` | Grafana Loki |
+| `GHLearning.EasyNLog.AppSeq` | Seq |
+| `GHLearning.EasyNLog.AppSentry` | Sentry |
 
-## source
+## Key features
+
+### Standardised API endpoints
+- `LoggersController` with endpoints that write Error, Info, Warning, Debug and Trace logs
+- `InfoController` that returns system information
+- Health checks at `/live` and `/healthz`
+
+### Documentation
+- Swagger UI (`/swagger`), ReDoc (`/api-docs`) and Scalar (`/scalar/v1`) from `/openapi/v1.json`
+- `.http` files for quick endpoint testing
+
+### Development practices
+- `.editorconfig` for consistent formatting
+- CI with GitHub Actions
+- Health monitoring and environment-specific configuration
+
+## Getting started
+
+Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download), plus the target system for the app you run (Elasticsearch, Loki, Seq or Sentry; see [ghlearning-easydocker](https://github.com/gordon-hung/ghlearning-easydocker)). Connection settings are in each project's `appsettings.json`.
+
+```bash
+dotnet build
+dotnet run --project src/GHLearning.EasyNLog.AppConsole
+```
+
+Call the `LoggersController` endpoints and check the output in the target system.
+
+## Sources
+
 - [NLog](https://github.com/NLog/NLog)
 - [NLog.Extensions.Logging](https://github.com/NLog/NLog.Extensions.Logging)
 - [NLog.Web](https://github.com/NLog/NLog.Web)
@@ -37,3 +56,7 @@ This repository serves as a practical reference for implementing NLog in real-wo
 - [NLog.Targets.Loki](https://github.com/corentinaltepe/nlog.loki)
 - [NLog.Targets.Sentry3](https://github.com/CurtisInstruments/NLog.Targets.Sentry)
 - [NLog.Targets.Seq](https://github.com/datalust/nlog-targets-seq)
+
+## For AI agents
+
+See [AGENTS.md](AGENTS.md) for repository conventions and commands.
