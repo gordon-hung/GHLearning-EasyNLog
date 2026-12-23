@@ -1,6 +1,0 @@
-@GHLearning.EasyNLog.AppSeq_HostAddress = http://localhost:5018
-
-GET {{GHLearning.EasyNLog.AppSeq_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###

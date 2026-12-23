@@ -5,15 +5,15 @@ VisualStudioVersion = 17.13.35818.85
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyNLog.AppConsole", "src\GHLearning.EasyNLog.AppConsole\GHLearning.EasyNLog.AppConsole.csproj", "{8B262C72-0528-4403-915F-D98529E87CBB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.NLogSample.AppConsole", "src\GHLearning.NLogSample.AppConsole\GHLearning.NLogSample.AppConsole.csproj", "{8B262C72-0528-4403-915F-D98529E87CBB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyNLog.AppSeq", "src\GHLearning.EasyNLog.AppSeq\GHLearning.EasyNLog.AppSeq.csproj", "{A35F9076-30BB-4D54-90DE-3E43D7916D63}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.NLogSample.AppSeq", "src\GHLearning.NLogSample.AppSeq\GHLearning.NLogSample.AppSeq.csproj", "{A35F9076-30BB-4D54-90DE-3E43D7916D63}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyNLog.AppElasticsearch", "src\GHLearning.EasyNLog.AppElasticsearch\GHLearning.EasyNLog.AppElasticsearch.csproj", "{D199DA9B-6E21-4B52-A97D-06B63E6A7546}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.NLogSample.AppElasticsearch", "src\GHLearning.NLogSample.AppElasticsearch\GHLearning.NLogSample.AppElasticsearch.csproj", "{D199DA9B-6E21-4B52-A97D-06B63E6A7546}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyNLog.AppSentry", "src\GHLearning.EasyNLog.AppSentry\GHLearning.EasyNLog.AppSentry.csproj", "{DE24766E-13D1-4D7D-9949-C73420202FAF}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.NLogSample.AppSentry", "src\GHLearning.NLogSample.AppSentry\GHLearning.NLogSample.AppSentry.csproj", "{DE24766E-13D1-4D7D-9949-C73420202FAF}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.EasyNLog.AppLoki", "src\GHLearning.EasyNLog.AppLoki\GHLearning.EasyNLog.AppLoki.csproj", "{64C95C73-84A9-4E4C-A323-AA328EF567E3}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GHLearning.NLogSample.AppLoki", "src\GHLearning.NLogSample.AppLoki\GHLearning.NLogSample.AppLoki.csproj", "{64C95C73-84A9-4E4C-A323-AA328EF567E3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

@@ -3,7 +3,7 @@ using System.Net.Sockets;
 using System.Reflection;
 using Microsoft.AspNetCore.Mvc;
 
-namespace GHLearning.EasyNLog.AppElasticsearch.Controllers;
+namespace GHLearning.NLogSample.AppLoki.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]

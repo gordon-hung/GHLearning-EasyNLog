@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easynlog**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-nlog-sample**.
 
 ## Read the README first
 
@@ -15,16 +15,16 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easynlog`
-- Solution: `GHLearning.EasyNLog.sln`
+- GitHub: `gordon-hung/ghlearning-nlog-sample`
+- Solution: `GHLearning.NLogSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyNLog.AppConsole/GHLearning.EasyNLog.AppConsole.csproj` (web)
-  - `src/GHLearning.EasyNLog.AppElasticsearch/GHLearning.EasyNLog.AppElasticsearch.csproj` (web)
-  - `src/GHLearning.EasyNLog.AppLoki/GHLearning.EasyNLog.AppLoki.csproj` (web)
-  - `src/GHLearning.EasyNLog.AppSentry/GHLearning.EasyNLog.AppSentry.csproj` (web)
-  - `src/GHLearning.EasyNLog.AppSeq/GHLearning.EasyNLog.AppSeq.csproj` (web)
+  - `src/GHLearning.NLogSample.AppConsole/GHLearning.NLogSample.AppConsole.csproj` (web)
+  - `src/GHLearning.NLogSample.AppElasticsearch/GHLearning.NLogSample.AppElasticsearch.csproj` (web)
+  - `src/GHLearning.NLogSample.AppLoki/GHLearning.NLogSample.AppLoki.csproj` (web)
+  - `src/GHLearning.NLogSample.AppSentry/GHLearning.NLogSample.AppSentry.csproj` (web)
+  - `src/GHLearning.NLogSample.AppSeq/GHLearning.NLogSample.AppSeq.csproj` (web)
 
 ## Build and test
 

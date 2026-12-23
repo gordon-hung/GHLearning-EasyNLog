@@ -1,0 +1,6 @@
+@GHLearning.NLogSample.AppLoki_HostAddress = http://localhost:5128
+
+GET {{GHLearning.NLogSample.AppLoki_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

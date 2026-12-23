@@ -1,0 +1,6 @@
+@GHLearning.NLogSample.AppElasticsearch_HostAddress = http://localhost:5265
+
+GET {{GHLearning.NLogSample.AppElasticsearch_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

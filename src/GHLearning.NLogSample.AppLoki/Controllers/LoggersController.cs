@@ -1,7 +1,7 @@
 ﻿using Microsoft.AspNetCore.Mvc;
-using GHLearning.EasyNLog.AppLoki.Controllers;
+using GHLearning.NLogSample.AppLoki.Controllers;
 
-namespace GHLearning.EasyNLog.AppLoki.Controllers;
+namespace GHLearning.NLogSample.AppLoki.Controllers;
 
 [Route("api/[controller]")]
 [ApiController]
